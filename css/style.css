@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f7fb;
+}
+
+.container {
+  width: 70%;
+  margin: 50px auto;
+}
+
+.main-layout {
+  height: 400px;
+  background-color: #18487b;
+  padding: 80px 20px;
+  border-radius: 30px;
+}
+
+.main-content {
+  text-align: center;
+}
+
+.main-content h1 {
+  color: #ffffff;
+}
+
+.main-content p {
+  color: #80d0ff;
+}
+
+.nav-links {
+  margin-top: 80px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 8px 18px;
+  margin: 0 4px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-section,
+.skills-section {
+  background-color: #ffffff;
+  margin-top: 30px;
+  padding: 40px;
+  border-radius: 30px;
+  height: 350px;
+}
+
+.experience-section {
+  background-color: #ffffff;
+  margin-top: 30px;
+  padding: 40px;
+  border-radius: 30px;
+  height: 550px;
+}
+
+.about-section h2,
+.skills-section h2,
+.experience-section h2 {
+  color: #0b3d73;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eef2f6;
+}
+
+.about-content img {
+  float: left;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-right: 30px;
+}
+
+.about-content p,
+.skills-content p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.about-content span {
+  color: #18487b;
+}
+
+.about-content a {
+  float: left;
+  background-color: #0d6efd;
+  color: #ffffff;
+  padding: 10px 25px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.skills {
+  float: left;
+  width: 45%;
+  height: 150px;
+  background-color: #f8fbff;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #e1e8ed;
+  margin-right: 20px;
+}
+
+.skills h3 {
+  color: #1864ab;
+  margin-bottom: 10px;
+}
+
+.skills p {
+  color: #666;
+}
+
+.experience-card {
+  background-color: #fafcff;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #eef2f6;
+  border-left: 5px solid #1971c2;
+  margin-bottom: 25px;
+  height: 190px;
+}
+
+.experience-card img {
+  float: left;
+  width: 70px;
+  height: 70px;
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid #e1e8ed;
+  margin-right: 20px;
+}
+
+.experience-card h3 {
+  color: #222;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.experience-card span {
+  color: #1971c2;
+}
+
+.experience-card p {
+  color: #555;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.contact-section {
+  background-color: #18487b;
+  margin-top: 30px;
+  padding: 40px;
+  border-radius: 30px;
+  height: 240px;
+}
+
+.contact-section h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.contact-section p {
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.contact-links a {
+  float: left;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer {
+  background-color: #07192f;
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.footer span {
+  color: #66b2ff;
+}
